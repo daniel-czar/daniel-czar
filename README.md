@@ -1,6 +1,6 @@
 Founder and systems builder working on how real-world uncertainty becomes models, prices, and decisions. I am currently co-founding a company building independent pricing and research infrastructure for prediction market contracts.
 
-My background includes four years at J.P. Morgan across institutional investing and corporate/investment banking, most recently as a multi-asset and quantitative investment specialist in Asset Management; eight years as a commissioned German Air Force officer; and an earlier B2B fintech I co-founded for corporate-finance teams.
+My background includes four years at J.P. Morgan across institutional investing and corporate/investment banking, most recently as a multi-asset and quantitative investment specialist in Asset Management; eight years with the German Air Force, including a U.S. Air Force Academy semester leading cadets and earning jump wings; and an earlier B2B fintech I co-founded for corporate-finance teams.
 
 My technical work sits at the intersection of market infrastructure, quantitative research, empirical machine learning, and governed AI systems. Most current projects are private; the work below is selected evidence of how I build.
 
