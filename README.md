@@ -7,4 +7,4 @@ My technical work sits at the intersection of market infrastructure, quantitativ
 **Selected work**
 
 - **[Helios OSS](https://github.com/daniel-czar/helios-oss)** — Sanitized public release of the automated Solana market-data, ML research, and execution stack; see the pinned repository below.
-- **[The Limits of Predictability in Memecoin Launches](https://drive.google.com/drive/folders/1PwVid-2Clhkrl56VBGD_ukPa25d_UcgW)** — Working paper on 37,460 launches and more than 200 million observations: early on-chain data identified manipulation and imminent pool failure, but not profitable winners reliably enough after costs.
+- **[The Limits of Predictability in Memecoin Launches](https://drive.google.com/file/d/1th9m04Zop0y5d9lhAuB9SVniVVTFv-8e/view?usp=drive_link)** — Working paper on 37,460 launches and more than 200 million observations: early on-chain data identified manipulation and imminent pool failure, but not profitable winners reliably enough after costs.
